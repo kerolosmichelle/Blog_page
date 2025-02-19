@@ -1,0 +1,129 @@
+#home{
+    background-image: url("https://th.bing.com/th/id/OIP.z3uN3aQzZwxri7IqjsOEVQHaFM?w=258&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7");
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    
+}
+.home1{
+    background-color: rgba(0, 0, 0,0.5);
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+p{
+    text-align: justify;
+}
+.service-text p {
+    text-align: center;
+}
+nav{
+    background-color: #3b4e54;
+}
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.navbar ul li {
+    padding: 10px 20px;
+}
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover {
+    color: #825da9;
+}
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #3b4e54;
+        position: absolute;
+        top: 50px;
+        left: 0;
+    }
+    .navbar ul.active {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
+.main-header{
+    font-family: "Whisper", serif;
+    font-weight: 600;
+    font-size: 50px;
+    font-style: normal;
+
+}
+.main-header::after{
+    content: "";
+    animation-duration: 6s;
+    animation-name: repeatparagraph;
+    animation-iteration-count: infinite;
+
+}
+
+@keyframes repeatparagraph {
+    0%{content:"|";}
+    10%{content: "ir |";}
+    20%{content: "ir Magdy|";}
+    30%{content: "ir Magdy |";}
+    40%{content: "ir Magdy Y|";}
+    50%{content: "ir Magdy Ya|";}
+    60%{content: "ir Magdy Yac|";}
+    70%{content: "ir Magdy Yaco|";}
+    80%{content: "ir Magdy Yacou|";}
+    90%{content: "ir Magdy Yacoub|";}
+    100%{content:"ir Magdy Yacoub |";
+    } 
+}
+
+/* Sections */
+.service-item:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+    
+}
+
+footer {
+    text-align: center;
+    background-color: #825da9;
+    color: white;
+    margin-top: 20px;
+    background-size: cover;
+}
+footer .footer-home{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,0.3);
+    
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    
+}
